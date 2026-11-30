@@ -23,7 +23,7 @@ import { withBase } from '../utils/paths';
     certs: { label: 'Certs', url: withBase('#certs'), group: 'Pages' },
     contact: { label: 'Contact', url: withBase('/contact'), group: 'Pages' },
     github: { label: 'GitHub', url: 'https://github.com/R4ch1d0x', group: 'Links', external: true },
-    htb: { label: 'Hack The Box', url: 'https://profile.hackthebox.com/profile/019f6d07-7dae-7093-9b96-c6475ed2b4cd?utm_medium=copy_url', group: 'Links', external: true }
+    htb: { label: 'Hack The Box', url: 'https://app.hackthebox.com/users/3997830', group: 'Links', external: true }
   };
   var EMAIL = atob('Y2hva3JhbmkucmFjaGlkMTBAZ21haWwuY29t');
 
@@ -320,7 +320,7 @@ var CMDS = {
     } else if (f === 'contact') {
       line('email    ' + EMAIL);
       linkLine('github   ', 'github.com', PAGES.github.url);
-      linkLine('htb      ', 'profile.hackthebox.com', PAGES.htb.url);
+      linkLine('htb      ', 'app.hackthebox.com', PAGES.htb.url);
     } else if (f === 'certs') {
       line('CCNA 1 & 2 (SRWE)   Cisco Networking Academy');
       line('Cybersecurity Bootcamp   CyberTalents');
