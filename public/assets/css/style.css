@@ -1206,6 +1206,23 @@ section+section {
   margin-top: 16px;
 }
 
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 12px;
+}
+
+.cv-btn.hire-btn {
+  border-color: #ffc23d;
+  background: #ffc23d;
+  box-shadow: 0 10px 30px -12px #ffc23d;
+}
+
+.cv-btn.hire-btn:hover {
+  border-color: #ffd77a;
+  background: #ffd77a;
+}
+
 #contact {
   background-image: radial-gradient(50% 90% at 50% 100%, rgba(255, 51, 68, 0.14), transparent 70%);
 }
